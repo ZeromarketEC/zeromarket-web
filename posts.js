@@ -21,6 +21,29 @@
 
 const POSTS = [
   {
+    id: "prueba-despliegue-automatico",
+    title: "¡Nuestra web ya se actualiza sola!",
+    date: "2026-07-21",
+    author: "Equipo ZeroMarket",
+    category: "Novedades",
+    cover: "⚡",
+    excerpt:
+      "Conectamos el sitio de ZeroMarket a un flujo de despliegue automático: cada cambio se publica solo en cuestión de minutos. Esta misma publicación es la prueba.",
+    body: `
+      <p>Pequeño hito técnico, pero importante: el sitio de <strong>ZeroMarket</strong>
+      ahora se actualiza de forma automática. Cada vez que publicamos un cambio, la web
+      se vuelve a desplegar sola en un par de minutos, sin pasos manuales.</p>
+
+      <h2>¿Por qué importa?</h2>
+      <p>Significa que podemos compartir avances del proyecto — hardware, navegación de
+      los robots, pruebas piloto — de forma ágil y constante. Esta misma publicación
+      apareció en el sitio automáticamente al guardarla.</p>
+
+      <p>Gracias por seguir de cerca el desarrollo de la tienda robótica autónoma.
+      ¡Se vienen más novedades!</p>
+    `
+  },
+  {
     id: "lanzamiento-zeromarket",
     title: "Presentamos ZeroMarket: la tienda que se atiende sola",
     date: "2026-07-21",
