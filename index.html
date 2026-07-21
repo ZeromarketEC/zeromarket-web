@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZeroMarket — La tienda robótica autónoma 24/7</title>
+  <meta name="description" content="ZeroMarket es una tienda de conveniencia autónoma operada por robots móviles KIBOT y pagos en efectivo. Abierta 24/7, sin personal, para gasolineras, hospitales, hoteles, universidades y edificios corporativos en Latinoamérica." />
+  <meta name="theme-color" content="#0b1120" />
+
+  <!-- Open Graph (para compartir en redes sociales) -->
+  <meta property="og:title" content="ZeroMarket — La tienda robótica autónoma 24/7" />
+  <meta property="og:description" content="Retail autónomo con robots móviles KIBOT y pagos en efectivo. Conveniencia 24/7 sin personal." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================ NAV ============================ -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark">Z</span> Zero<span>Market</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#que-es">Qué es</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#tecnologia">Tecnología</a></li>
+        <li><a href="#casos">Casos de uso</a></li>
+        <li><a href="#novedades">Novedades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <div class="nav__cta">
+        <a class="btn btn--ghost btn--sm" href="blog.html">Blog</a>
+        <a class="btn btn--primary btn--sm" href="#contacto">Quiero un piloto</a>
+        <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================ HERO ============================ -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="reveal">
+          <span class="hero__badge"><span class="dot"></span> Proyecto activo · Quito, Ecuador</span>
+          <h1>La tienda que <span>se atiende sola</span>, 24 horas al día</h1>
+          <p class="hero__lead">
+            ZeroMarket es una tienda de conveniencia autónoma: robots móviles KIBOT
+            recogen tus productos y una plataforma de pago acepta efectivo y medios
+            digitales. Sin filas, sin personal por turnos.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contacto">Solicitar un piloto</a>
+            <a class="btn btn--ghost" href="#como-funciona">Ver cómo funciona</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat"><b>24/7</b><span>Operación desatendida</span></div>
+            <div class="hero__stat"><b>0</b><span>Personal por turnos</span></div>
+            <div class="hero__stat"><b>+5</b><span>Segmentos objetivo</span></div>
+          </div>
+        </div>
+
+        <!-- Maqueta visual animada de la tienda -->
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="store-mock">
+            <div class="store-mock__row">
+              <div class="store-mock__bot">🤖</div>
+              <div class="store-mock__bar"><i></i></div>
+            </div>
+            <div class="store-mock__tiles">
+              <div class="store-mock__tile">🥤</div>
+              <div class="store-mock__tile">🍫</div>
+              <div class="store-mock__tile">☕</div>
+              <div class="store-mock__tile">🧴</div>
+              <div class="store-mock__tile">🍪</div>
+              <div class="store-mock__tile">💊</div>
+            </div>
+            <div class="store-mock__pay">
+              <span>Pago recibido</span> <b>✓ Efectivo</b>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ QUÉ ES ============================ -->
+    <section class="section" id="que-es">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Qué es ZeroMarket</span>
+          <h2>Retail autónomo, pensado para Latinoamérica</h2>
+          <p>
+            Combinamos robótica móvil, visión por computadora y pagos en efectivo para
+            operar tiendas de conveniencia sin personal en ubicaciones de alto tráfico y
+            público cautivo. El objetivo: llevar la conveniencia 24/7 a lugares donde hoy
+            no es rentable tener una tienda atendida.
+          </p>
+        </div>
+        <div class="grid grid--3">
+          <div class="card reveal">
+            <div class="card__icon">🕓</div>
+            <h3>Abierta siempre</h3>
+            <p>Funciona las 24 horas, todos los días, sin depender de turnos de personal ni horarios de cierre.</p>
+          </div>
+          <div class="card reveal">
+            <div class="card__icon">💵</div>
+            <h3>Paga como quieras</h3>
+            <p>Plataforma de pago que acepta billetes y monedas, además de medios digitales — clave en mercados con alto uso de efectivo.</p>
+          </div>
+          <div class="card reveal">
+            <div class="card__icon">📉</div>
+            <h3>Menor costo operativo</h3>
+            <p>Elimina el gasto de personal por turnos, la mayor carga de operar un local abierto día y noche.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= CÓMO FUNCIONA ======================= -->
+    <section class="section section--alt" id="como-funciona">
+      <div class="container">
+        <div class="section__head section__head reveal">
+          <span class="section__eyebrow">Cómo funciona</span>
+          <h2>De la pantalla a tu mano en segundos</h2>
+          <p>Cuatro pasos simples para el cliente; toda la complejidad la resuelven los robots.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step__num"></div>
+            <h3>Elige</h3>
+            <p>El cliente selecciona el producto en una pantalla táctil de la tienda.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step__num"></div>
+            <h3>Paga</h3>
+            <p>Paga en efectivo (billetes o monedas) o con medios digitales de forma segura.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step__num"></div>
+            <h3>El robot recoge</h3>
+            <p>Un robot KIBOT navega el almacén, localiza el producto y lo transporta.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step__num"></div>
+            <h3>Retira</h3>
+            <p>El producto se entrega en la ventanilla. Todo el proceso queda registrado.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= TECNOLOGÍA ========================= -->
+    <section class="section" id="tecnologia">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Tecnología propia</span>
+          <h2>Robótica e ingeniería desarrollada en casa</h2>
+          <p>Diseñamos nuestro propio hardware y software: desde las placas de control de motores hasta el sistema de navegación de los robots.</p>
+        </div>
+        <div class="tech">
+          <ul class="tech__list reveal">
+            <li>
+              <span class="tick">✓</span>
+              <div><b>Robots móviles KIBOT</b><span>Plataforma de robots tipo KIVA que transportan productos dentro de la tienda con navegación autónoma.</span></div>
+            </li>
+            <li>
+              <span class="tick">✓</span>
+              <div><b>Visión por computadora</b><span>Cámaras de techo y marcadores visuales para ubicar los robots y guiar la entrega con precisión.</span></div>
+            </li>
+            <li>
+              <span class="tick">✓</span>
+              <div><b>Electrónica a medida</b><span>Placas de control diseñadas para mover múltiples motores de forma simultánea y confiable.</span></div>
+            </li>
+            <li>
+              <span class="tick">✓</span>
+              <div><b>Pagos en efectivo integrados</b><span>Validador de billetes y mecanismo de monedas conectados directamente al sistema de venta.</span></div>
+            </li>
+          </ul>
+          <div class="tech__panel reveal">
+            <h3 class="mt-0">Ficha del sistema</h3>
+            <div class="spec"><span>Plataforma robótica</span><b>KIBOT (tipo KIVA)</b></div>
+            <div class="spec"><span>Navegación</span><b>Autónoma + visión</b></div>
+            <div class="spec"><span>Pagos</span><b>Efectivo + digital</b></div>
+            <div class="spec"><span>Operación</span><b>24 / 7 desatendida</b></div>
+            <div class="spec"><span>Mercado objetivo</span><b>Latinoamérica</b></div>
+            <div class="spec"><span>Origen</span><b>Quito, Ecuador</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= CASOS DE USO ========================= -->
+    <section class="section section--alt" id="casos">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Casos de uso</span>
+          <h2>Ideal para lugares con público cautivo</h2>
+          <p>Ubicaciones con mucho flujo de personas durante largas horas, donde una tienda 24/7 marca la diferencia.</p>
+        </div>
+        <div class="grid grid--3">
+          <div class="usecase reveal"><div class="usecase__emoji">⛽</div><div><h3>Gasolineras</h3><p>Conveniencia a cualquier hora para conductores en ruta.</p></div></div>
+          <div class="usecase reveal"><div class="usecase__emoji">🏢</div><div><h3>Edificios corporativos</h3><p>Snacks y esenciales sin salir de la oficina.</p></div></div>
+          <div class="usecase reveal"><div class="usecase__emoji">🏥</div><div><h3>Hospitales</h3><p>Atención a familiares y personal en turnos nocturnos.</p></div></div>
+          <div class="usecase reveal"><div class="usecase__emoji">🏨</div><div><h3>Hoteles</h3><p>Servicio 24/7 para huéspedes sin ampliar plantilla.</p></div></div>
+          <div class="usecase reveal"><div class="usecase__emoji">🎓</div><div><h3>Universidades</h3><p>Alto tráfico estudiantil durante todo el día.</p></div></div>
+          <div class="usecase reveal"><div class="usecase__emoji">🏗️</div><div><h3>Y más</h3><p>Cualquier ubicación con demanda constante y público cautivo.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= NOVEDADES ========================= -->
+    <section class="section" id="novedades">
+      <div class="container">
+        <div class="section__head reveal" style="display:flex; justify-content:space-between; align-items:flex-end; gap:20px; max-width:none;">
+          <div style="max-width:640px">
+            <span class="section__eyebrow">Novedades</span>
+            <h2>Lo último del proyecto</h2>
+            <p>Avances de ingeniería, hitos de negocio y anuncios de ZeroMarket.</p>
+          </div>
+          <a class="btn btn--ghost btn--sm" href="blog.html">Ver todo el blog →</a>
+        </div>
+        <!-- Las publicaciones se generan automáticamente desde posts.js -->
+        <div class="posts" id="home-posts"></div>
+      </div>
+    </section>
+
+    <!-- ============================ CTA ============================ -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="cta reveal">
+          <h2>¿Tienes una ubicación ideal o quieres invertir?</h2>
+          <p>Estamos instalando las primeras tiendas ZeroMarket y buscando aliados. Conversemos sin compromiso.</p>
+          <div class="cta__actions">
+            <a class="btn btn--primary" href="#contacto">Solicitar un piloto</a>
+            <a class="btn btn--ghost" href="#contacto">Quiero invertir</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= CONTACTO ========================= -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <span class="section__eyebrow">Contacto</span>
+            <h2>Hablemos</h2>
+            <p class="text-muted">Cuéntanos si eres un posible aliado, cliente piloto o inversor. Te responderemos personalmente.</p>
+            <div class="contact-info" style="margin-top:26px">
+              <div class="item"><span class="ico">📧</span><div><b>Correo</b><span>jmdelgado2001@gmail.com</span></div></div>
+              <div class="item"><span class="ico">📍</span><div><b>Ubicación</b><span>Quito, Ecuador</span></div></div>
+              <div class="item"><span class="ico">💼</span><div><b>Proyecto</b><span>ZeroMarket — Retail robótico autónomo</span></div></div>
+            </div>
+          </div>
+
+          <form class="card reveal" id="contact-form" novalidate>
+            <div class="field">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+            </div>
+            <div class="field">
+              <label for="email">Correo electrónico</label>
+              <input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" required />
+            </div>
+            <div class="field">
+              <label for="tipo">Me interesa como…</label>
+              <select id="tipo" name="tipo">
+                <option>Cliente piloto (tengo una ubicación)</option>
+                <option>Inversor</option>
+                <option>Proveedor / aliado</option>
+                <option>Consulta general</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos brevemente…" required></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit" style="width:100%; justify-content:center;">Enviar mensaje</button>
+            <p id="contact-note" class="text-muted" hidden style="margin-top:14px; font-size:.88rem;">
+              Se abrió tu aplicación de correo con el mensaje listo para enviar. Si no ocurrió, escríbenos a jmdelgado2001@gmail.com.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="index.html"><span class="brand__mark">Z</span> Zero<span>Market</span></a>
+          <p class="footer__desc" style="margin-top:14px">Tiendas de conveniencia autónomas operadas por robots. Conveniencia 24/7 para Latinoamérica.</p>
+        </div>
+        <div>
+          <h4>Producto</h4>
+          <ul>
+            <li><a href="#que-es">Qué es</a></li>
+            <li><a href="#como-funciona">Cómo funciona</a></li>
+            <li><a href="#tecnologia">Tecnología</a></li>
+            <li><a href="#casos">Casos de uso</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Recursos</h4>
+          <ul>
+            <li><a href="blog.html">Blog / Novedades</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="admin.html">Crear publicación</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="mailto:jmdelgado2001@gmail.com">jmdelgado2001@gmail.com</a></li>
+            <li><a href="#contacto">Quito, Ecuador</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year></span> ZeroMarket. Todos los derechos reservados.</span>
+        <span>Hecho en Quito, Ecuador 🇪🇨</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="posts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

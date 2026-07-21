@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publicación — ZeroMarket</title>
+  <meta name="description" content="Publicación del proyecto ZeroMarket." />
+  <meta name="theme-color" content="#0b1120" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html"><span class="brand__mark">Z</span> Zero<span>Market</span></a>
+      <ul class="nav__links">
+        <li><a href="index.html#que-es">Qué es</a></li>
+        <li><a href="index.html#como-funciona">Cómo funciona</a></li>
+        <li><a href="index.html#tecnologia">Tecnología</a></li>
+        <li><a href="index.html#casos">Casos de uso</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+      </ul>
+      <div class="nav__cta">
+        <a class="btn btn--primary btn--sm" href="index.html#contacto">Quiero un piloto</a>
+        <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <!-- El contenido de la publicación se inyecta según el ?id= de la URL -->
+        <div id="post-root"></div>
+
+        <div class="center" style="margin-top:50px">
+          <a class="btn btn--ghost" href="index.html#contacto">¿Te interesa el proyecto? Hablemos →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border-top:0; padding-top:0;">
+        <span>© <span data-year></span> ZeroMarket. Todos los derechos reservados.</span>
+        <a class="post-card__link" href="blog.html">← Todas las publicaciones</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="posts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crear publicación — ZeroMarket</title>
+  <meta name="description" content="Generador de publicaciones para el blog de ZeroMarket. Llena el formulario y copia el bloque de código." />
+  <meta name="theme-color" content="#0b1120" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .admin-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+    @media (max-width: 960px) { .admin-grid { grid-template-columns: 1fr; } }
+    .code-out {
+      background: #05080f; border: 1px solid var(--border); border-radius: var(--radius-sm);
+      padding: 18px; font-family: "Consolas", "Menlo", monospace; font-size: .82rem;
+      color: #b8f3ff; white-space: pre-wrap; word-break: break-word; max-height: 420px; overflow: auto;
+    }
+    .steps-guide { counter-reset: g; list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+    .steps-guide li { counter-increment: g; display: flex; gap: 12px; color: var(--text-muted); font-size: .93rem; }
+    .steps-guide li::before {
+      content: counter(g); flex: 0 0 auto; width: 24px; height: 24px; border-radius: 50%;
+      background: var(--grad-brand); color: #04121a; font-weight: 800; display: grid; place-items: center; font-size: .8rem;
+    }
+    .preview-wrap { position: sticky; top: 90px; }
+    .hint { font-size: .82rem; color: var(--text-muted); margin-top: 6px; }
+  </style>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html"><span class="brand__mark">Z</span> Zero<span>Market</span></a>
+      <div class="nav__cta">
+        <a class="btn btn--ghost btn--sm" href="blog.html">Ver blog</a>
+        <a class="btn btn--primary btn--sm" href="index.html">Inicio</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal" style="max-width:820px">
+          <span class="section__eyebrow">Herramienta interna</span>
+          <h2>Crear una publicación</h2>
+          <p>Llena el formulario, revisa la vista previa y copia el bloque de código generado.
+             No se envía nada a internet: todo ocurre en tu navegador.</p>
+        </div>
+
+        <div class="admin-grid">
+          <!-- ---------------- Formulario ---------------- -->
+          <form class="card reveal" id="post-form" style="padding:28px">
+            <div class="field">
+              <label for="f-title">Título *</label>
+              <input id="f-title" type="text" placeholder="Ej: Instalamos la primera tienda piloto" required />
+            </div>
+
+            <div class="field">
+              <label for="f-cover">Portada (emoji o URL de imagen)</label>
+              <input id="f-cover" type="text" value="📰" placeholder="🤖  o  https://.../foto.jpg" />
+              <p class="hint">Un emoji funciona perfecto. Si pones una URL de imagen, se usará como portada.</p>
+            </div>
+
+            <div class="grid grid--2" style="gap:16px">
+              <div class="field">
+                <label for="f-category">Categoría</label>
+                <select id="f-category">
+                  <option>Novedades</option>
+                  <option>Tecnología</option>
+                  <option>Negocio</option>
+                  <option>Evento</option>
+                  <option>Prensa</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-date">Fecha</label>
+                <input id="f-date" type="date" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-author">Autor</label>
+              <input id="f-author" type="text" value="Equipo ZeroMarket" />
+            </div>
+
+            <div class="field">
+              <label for="f-excerpt">Resumen corto *</label>
+              <textarea id="f-excerpt" style="min-height:70px" placeholder="Una o dos frases que se muestran en la tarjeta del blog." required></textarea>
+            </div>
+
+            <div class="field">
+              <label for="f-body">Contenido *</label>
+              <textarea id="f-body" style="min-height:200px" placeholder="Escribe aquí. Deja una línea en blanco entre párrafos.
+
+Para un subtítulo, escribe una línea que empiece con ## así:
+## Mi subtítulo
+
+Para una lista, empieza líneas con - así:
+- Primer punto
+- Segundo punto"></textarea>
+              <p class="hint">Formato simple: línea en blanco = nuevo párrafo · <code>## Texto</code> = subtítulo · <code>- </code> = viñeta.</p>
+            </div>
+
+            <button class="btn btn--primary" type="submit" style="width:100%; justify-content:center;">
+              Generar código de la publicación
+            </button>
+          </form>
+
+          <!-- ---------------- Salida / Vista previa ---------------- -->
+          <div class="preview-wrap reveal">
+            <div class="card" style="padding:24px; margin-bottom:22px;">
+              <h3 class="mt-0">Cómo publicarla</h3>
+              <ol class="steps-guide">
+                <li>Completa el formulario y pulsa «Generar código».</li>
+                <li>Pulsa «Copiar» en el bloque de abajo.</li>
+                <li>Abre el archivo <code>posts.js</code> en tu editor.</li>
+                <li>Pega el bloque justo después de <code>const POSTS = [</code> (al inicio del array).</li>
+                <li>Guarda y sube los cambios (git push). ¡Listo!</li>
+              </ol>
+            </div>
+
+            <div class="card" style="padding:24px">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+                <h3 class="mt-0" style="margin:0">Código generado</h3>
+                <button class="btn btn--ghost btn--sm" id="copy-btn" type="button" disabled>Copiar</button>
+              </div>
+              <div class="code-out" id="code-out">El código aparecerá aquí después de generar…</div>
+              <p class="hint" id="copy-note" hidden>✓ Copiado al portapapeles.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border-top:0; padding-top:0;">
+        <span>© <span data-year></span> ZeroMarket · Herramienta interna</span>
+        <a class="post-card__link" href="index.html">← Volver al inicio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+  /* ===================================================================
+     Generador de publicaciones (solo esta página).
+     Convierte el formulario en un objeto de POSTS listo para pegar.
+     =================================================================== */
+  (function () {
+    "use strict";
+    const $ = (s) => document.querySelector(s);
+
+    // Fecha de hoy por defecto
+    $("#f-date").value = new Date().toISOString().slice(0, 10);
+
+    /** Crea un "slug" (id) a partir del título. */
+    function slugify(text) {
+      return text.toString().toLowerCase().trim()
+        .normalize("NFD").replace(/[\u0300-\u036f]/g, "")  // quita acentos
+        .replace(/[^a-z0-9]+/g, "-")                          // no alfanumérico -> guion
+        .replace(/^-+|-+$/g, "")                              // recorta guiones
+        .slice(0, 60) || "publicacion";
+    }
+
+    /** Escapa comillas y backslashes para meter texto dentro de un string JS. */
+    function jsString(text) {
+      return String(text).replace(/\\/g, "\\\\").replace(/`/g, "\\`").replace(/\$\{/g, "\\${");
+    }
+
+    /** Convierte el texto simple del contenido a HTML (párrafos, ## y -). */
+    function toHtml(raw) {
+      const lines = raw.replace(/\r/g, "").split("\n");
+      const out = [];
+      let list = null;
+      const flushList = () => { if (list) { out.push("<ul>" + list.join("") + "</ul>"); list = null; } };
+
+      let paragraph = [];
+      const flushPara = () => {
+        if (paragraph.length) { out.push("<p>" + paragraph.join(" ") + "</p>"); paragraph = []; }
+      };
+
+      for (const line of lines) {
+        const t = line.trim();
+        if (t === "") { flushList(); flushPara(); continue; }
+        if (t.startsWith("### ")) { flushList(); flushPara(); out.push("<h3>" + esc(t.slice(4)) + "</h3>"); continue; }
+        if (t.startsWith("## "))  { flushList(); flushPara(); out.push("<h2>" + esc(t.slice(3)) + "</h2>"); continue; }
+        if (t.startsWith("- "))   { flushPara(); (list = list || []).push("<li>" + esc(t.slice(2)) + "</li>"); continue; }
+        flushList(); paragraph.push(esc(t));
+      }
+      flushList(); flushPara();
+      return out.join("\n      ");
+    }
+
+    function esc(s) {
+      return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    let lastCode = "";
+
+    $("#post-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const title    = $("#f-title").value.trim();
+      const excerpt  = $("#f-excerpt").value.trim();
+      const bodyRaw  = $("#f-body").value.trim();
+
+      if (!title || !excerpt || !bodyRaw) {
+        alert("Completa al menos el título, el resumen y el contenido.");
+        return;
+      }
+
+      const id       = slugify(title);
+      const date     = $("#f-date").value || new Date().toISOString().slice(0, 10);
+      const author   = $("#f-author").value.trim() || "Equipo ZeroMarket";
+      const category = $("#f-category").value;
+      const cover    = $("#f-cover").value.trim() || "📰";
+      const bodyHtml = toHtml(bodyRaw);
+
+      lastCode =
+`  {
+    id: "${jsString(id)}",
+    title: "${jsString(title)}",
+    date: "${jsString(date)}",
+    author: "${jsString(author)}",
+    category: "${jsString(category)}",
+    cover: "${jsString(cover)}",
+    excerpt:
+      "${jsString(excerpt)}",
+    body: \`
+      ${bodyHtml}
+    \`
+  },`;
+
+      $("#code-out").textContent = lastCode;
+      $("#copy-btn").disabled = false;
+      $("#copy-note").hidden = true;
+    });
+
+    $("#copy-btn").addEventListener("click", async function () {
+      if (!lastCode) return;
+      try {
+        await navigator.clipboard.writeText(lastCode);
+      } catch (_) {
+        // Respaldo si el navegador bloquea el portapapeles
+        const ta = document.createElement("textarea");
+        ta.value = lastCode; document.body.appendChild(ta); ta.select();
+        document.execCommand("copy"); document.body.removeChild(ta);
+      }
+      $("#copy-note").hidden = false;
+    });
+  })();
+  </script>
+</body>
+</html>
