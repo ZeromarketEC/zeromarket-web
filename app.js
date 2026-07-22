@@ -229,6 +229,27 @@
     containers.forEach(c => { c.innerHTML = html; c.hidden = !html; });
   }
 
+  /* ----------------------- Fotos reales (opcional) ------------------ */
+  function initImages() {
+    const imgs = (window.ZM_CONFIG || {}).images || {};
+    if (imgs.hero) {
+      const el = $("#hero-visual");
+      if (el) {
+        el.classList.add("has-photo");
+        el.innerHTML = `<img src="${imgs.hero}" alt="Robot KIBOT de ZeroMarket" loading="lazy" />`;
+      }
+    }
+    if (imgs.tech) {
+      const tech = $(".tech");
+      if (tech && tech.parentNode) {
+        const wrap = document.createElement("div");
+        wrap.className = "tech__photo reveal";
+        wrap.innerHTML = `<img src="${imgs.tech}" alt="Tecnología de ZeroMarket" loading="lazy" />`;
+        tech.parentNode.insertBefore(wrap, tech);
+      }
+    }
+  }
+
   /* ----------------------- Analítica Cloudflare --------------------- */
   function initAnalytics() {
     const token = (window.ZM_CONFIG || {}).cloudflareToken;
@@ -250,6 +271,7 @@
     initYear();
     initWhatsApp();
     initSocial();
+    initImages();
     initAnalytics();
     initReveal();
     // Re-aplica el idioma por si se inyectó contenido nuevo (botón WhatsApp)

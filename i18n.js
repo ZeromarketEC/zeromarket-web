@@ -33,7 +33,7 @@ const I18N = {
     stat2: "Personal por turnos",
     stat3: "Segmentos objetivo",
     mock_pay: "Pago recibido",
-    mock_cash: "✓ Efectivo",
+    mock_cash: "Efectivo",
 
     /* Qué es */
     ques_eyebrow: "Qué es ZeroMarket",
@@ -181,7 +181,7 @@ const I18N = {
     stat2: "Shift staff",
     stat3: "Target segments",
     mock_pay: "Payment received",
-    mock_cash: "✓ Cash",
+    mock_cash: "Cash",
 
     /* About */
     ques_eyebrow: "What is ZeroMarket",

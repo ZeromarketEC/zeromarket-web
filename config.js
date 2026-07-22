@@ -28,5 +28,16 @@ window.ZM_CONFIG = {
   /* --- Analítica (Cloudflare Web Analytics) -----------------------------
      Pega aquí el token que te da Cloudflare (una cadena de letras y
      números). Si lo dejas vacío, la analítica no se carga.              */
-  cloudflareToken: ""
+  cloudflareToken: "",
+
+  /* --- Fotos reales (opcional) ------------------------------------------
+     Cuando tengas fotos reales de tu robot / tienda, sube la imagen al
+     repositorio y pon aquí el nombre del archivo (ej. "robot.jpg").
+     Mientras estén vacías, se muestran las ilustraciones profesionales.
+       hero      -> imagen grande del hero (recomendado: horizontal)
+       tech      -> imagen en la sección de Tecnología                    */
+  images: {
+    hero: "",
+    tech: ""
+  }
 };

@@ -452,3 +452,29 @@ p  { margin: 0 0 1rem; }
 }
 .social-ico svg { width: 18px; height: 18px; }
 .social-ico:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-2px); }
+
+/* --------------------------- 17. Iconos SVG -------------------------- */
+.ic { width: 24px; height: 24px; display: inline-block; vertical-align: middle; color: inherit; }
+.card__icon { color: var(--accent); }
+.card__icon .ic { width: 26px; height: 26px; }
+.usecase__ic {
+  flex: 0 0 auto; width: 46px; height: 46px; border-radius: 12px;
+  background: var(--grad-soft); border: 1px solid var(--border);
+  display: grid; place-items: center; color: var(--accent);
+}
+.usecase__ic .ic { width: 24px; height: 24px; }
+.tech__list .tick .ic--sm { width: 15px; height: 15px; }
+.contact-info .ico { color: var(--accent); display: grid; place-items: center; }
+.contact-info .ico .ic { width: 22px; height: 22px; }
+.store-mock__bot .ic { width: 30px; height: 30px; color: #04121a; }
+.store-mock__tile { color: var(--text-muted); }
+.store-mock__tile .ic { width: 26px; height: 26px; }
+.store-mock__pay b { display: inline-flex; align-items: center; gap: 6px; }
+.store-mock__pay .ic--check { width: 17px; height: 17px; color: var(--success); }
+
+/* Hueco para foto real del hero / tecnología (se activa desde config.js) */
+#hero-visual.has-photo, #tech-visual.has-photo { padding: 0; overflow: hidden; border: 0; }
+#hero-visual img, #tech-visual img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 18px; }
+#tech-visual.has-photo { min-height: 320px; }
+.tech__photo { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); margin-bottom: 32px; box-shadow: var(--shadow); }
+.tech__photo img { width: 100%; display: block; max-height: 420px; object-fit: cover; }
