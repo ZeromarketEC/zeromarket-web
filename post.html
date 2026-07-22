@@ -6,6 +6,10 @@
   <title>Publicación — ZeroMarket</title>
   <meta name="description" content="Publicación del proyecto ZeroMarket." />
   <meta name="theme-color" content="#0b1120" />
+  <meta property="og:title" content="Publicación — ZeroMarket" />
+  <meta property="og:image" content="https://zeromarket-ec.netlify.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://zeromarket-ec.netlify.app/og-image.png" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -15,15 +19,16 @@
     <div class="container nav__inner">
       <a class="brand" href="index.html"><span class="brand__mark">Z</span> Zero<span>Market</span></a>
       <ul class="nav__links">
-        <li><a href="index.html#que-es">Qué es</a></li>
-        <li><a href="index.html#como-funciona">Cómo funciona</a></li>
-        <li><a href="index.html#tecnologia">Tecnología</a></li>
-        <li><a href="index.html#casos">Casos de uso</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="index.html#contacto">Contacto</a></li>
+        <li><a href="index.html#que-es" data-i18n="nav_ques">Qué es</a></li>
+        <li><a href="index.html#como-funciona" data-i18n="nav_como">Cómo funciona</a></li>
+        <li><a href="index.html#tecnologia" data-i18n="nav_tec">Tecnología</a></li>
+        <li><a href="index.html#casos" data-i18n="nav_casos">Casos de uso</a></li>
+        <li><a href="blog.html" data-i18n="nav_blog">Blog</a></li>
+        <li><a href="index.html#contacto" data-i18n="nav_contacto">Contacto</a></li>
       </ul>
       <div class="nav__cta">
-        <a class="btn btn--primary btn--sm" href="index.html#contacto">Quiero un piloto</a>
+        <button class="lang-toggle" data-lang-toggle aria-label="Switch to English">EN</button>
+        <a class="btn btn--primary btn--sm" href="index.html#contacto" data-i18n="nav_cta">Quiero un piloto</a>
         <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
       </div>
     </div>
@@ -36,7 +41,7 @@
         <div id="post-root"></div>
 
         <div class="center" style="margin-top:50px">
-          <a class="btn btn--ghost" href="index.html#contacto">¿Te interesa el proyecto? Hablemos →</a>
+          <a class="btn btn--ghost" href="index.html#contacto" data-i18n="post_cta">¿Te interesa el proyecto? Hablemos →</a>
         </div>
       </div>
     </section>
@@ -45,13 +50,15 @@
   <footer class="footer">
     <div class="container">
       <div class="footer__bottom" style="border-top:0; padding-top:0;">
-        <span>© <span data-year></span> ZeroMarket. Todos los derechos reservados.</span>
+        <span>© <span data-year></span> <span data-i18n="footer_rights">ZeroMarket. Todos los derechos reservados.</span></span>
         <a class="post-card__link" href="blog.html">← Todas las publicaciones</a>
       </div>
     </div>
   </footer>
 
+  <script src="config.js"></script>
   <script src="posts.js"></script>
+  <script src="i18n.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
