@@ -78,7 +78,7 @@
   .hero .bg img{width:100%;height:100%;object-fit:cover}
   .hero .bg::after{content:"";position:absolute;inset:0;
     background:linear-gradient(180deg,rgba(8,11,20,.74) 0%,rgba(8,11,20,.34) 44%,rgba(8,11,20,.48) 72%,rgba(8,11,20,.72) 100%)}
-  .hero .bg .heroart{width:100%;height:100%;display:block}
+  .hero .bg .heroart{width:100%;height:100%;display:block;object-fit:cover}
   .hero .bg.noimg{background:radial-gradient(1200px 700px at 50% 30%,#1b2740,#0c1017 70%)}
   .hero .inner{position:relative;z-index:2;max-width:960px;padding:0 26px}
   .hero .kick{display:inline-flex;align-items:center;gap:9px;font-family:'Space Mono',monospace;text-transform:uppercase;
@@ -271,91 +271,9 @@
 <!-- HERO -->
 <section class="hero">
   <div class="bg">
-    <svg class="heroart" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <radialGradient id="env" cx="50%" cy="24%" r="85%">
-          <stop offset="0%" stop-color="#1b2a54"/><stop offset="46%" stop-color="#0c1428"/><stop offset="100%" stop-color="#04060d"/>
-        </radialGradient>
-        <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#0b1122"/><stop offset="100%" stop-color="#03050c"/>
-        </linearGradient>
-        <linearGradient id="bodyW" x1="0.15" y1="0" x2="0.85" y2="1">
-          <stop offset="0%" stop-color="#ffffff"/><stop offset="45%" stop-color="#dce6f4"/><stop offset="100%" stop-color="#93a6c4"/>
-        </linearGradient>
-        <linearGradient id="shelfg" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#16223f"/><stop offset="100%" stop-color="#0c1730"/>
-        </linearGradient>
-        <linearGradient id="cardF" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#e7bd7c"/><stop offset="100%" stop-color="#cf9a52"/>
-        </linearGradient>
-        <radialGradient id="eyeg" cx="50%" cy="45%" r="60%">
-          <stop offset="0%" stop-color="#eafdff"/><stop offset="50%" stop-color="#3fdcff"/><stop offset="100%" stop-color="#0a9fd6"/>
-        </radialGradient>
-        <linearGradient id="led" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stop-color="#1d6fff"/><stop offset="100%" stop-color="#38dcff"/>
-        </linearGradient>
-        <filter id="sf" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
-        <filter id="bg2" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="26"/></filter>
-      </defs>
-
-      <!-- environment -->
-      <rect width="1600" height="900" fill="#05070f"/>
-      <rect width="1600" height="900" fill="url(#env)"/>
-      <rect x="0" y="650" width="1600" height="250" fill="url(#floor)"/>
-      <g class="glow" fill="#2f6bff" filter="url(#bg2)" opacity=".5"><ellipse cx="800" cy="430" rx="460" ry="320"/></g>
-
-      <!-- LEFT: shelves with products -->
-      <g>
-        <rect x="110" y="250" width="250" height="420" rx="10" fill="url(#shelfg)" stroke="#28407a" stroke-opacity=".5"/>
-        <g stroke="#2c4d8f" stroke-width="6" opacity=".7">
-          <line x1="120" y1="360" x2="350" y2="360"/><line x1="120" y1="470" x2="350" y2="470"/><line x1="120" y1="580" x2="350" y2="580"/>
-        </g>
-        <!-- product boxes on shelves -->
-        <g>
-          <rect x="140" y="315" width="42" height="40" rx="4" fill="#3a67c0"/><rect x="196" y="312" width="38" height="43" rx="4" fill="#4f8bff"/><rect x="250" y="318" width="46" height="37" rx="4" fill="#2a4e93"/><rect x="306" y="315" width="34" height="40" rx="4" fill="#e7bd7c"/>
-          <rect x="140" y="425" width="40" height="40" rx="4" fill="#e7bd7c"/><rect x="194" y="422" width="44" height="43" rx="4" fill="#3a67c0"/><rect x="252" y="428" width="40" height="37" rx="4" fill="#4f8bff"/><rect x="306" y="425" width="34" height="40" rx="4" fill="#2a4e93"/>
-          <rect x="140" y="535" width="46" height="42" rx="4" fill="#4f8bff"/><rect x="200" y="533" width="38" height="44" rx="4" fill="#e7bd7c"/><rect x="252" y="538" width="42" height="39" rx="4" fill="#3a67c0"/><rect x="308" y="535" width="32" height="42" rx="4" fill="#2a4e93"/>
-        </g>
-        <!-- sparkle marking the pick spot -->
-        <circle class="spark" cx="235" cy="300" r="6" fill="#7fe4ff"/>
-      </g>
-
-      <!-- RIGHT: person receiving -->
-      <g transform="translate(1250,360)">
-        <!-- counter -->
-        <rect x="-70" y="300" width="300" height="30" rx="6" fill="#141c33"/>
-        <!-- body -->
-        <path d="M-40 300 q0 -120 40 -120 q40 0 40 120 z" fill="#1b2740"/>
-        <circle cx="0" cy="150" r="34" fill="#2a3a5e"/>
-        <!-- arm that raises to receive -->
-        <g class="arm"><rect x="-8" y="196" width="70" height="18" rx="9" fill="#2a3a5e"/><circle cx="66" cy="205" r="13" fill="#33507f"/></g>
-        <!-- delivered box popping to hands -->
-        <g class="givebox"><rect x="52" y="176" width="40" height="34" rx="4" fill="url(#cardF)"/><path d="M52 188 h40" stroke="#a9812f" stroke-width="2.5" opacity=".6"/></g>
-      </g>
-
-      <!-- ground shadow that moves with robot -->
-      <g class="robot">
-        <ellipse cx="700" cy="792" rx="150" ry="26" fill="#01030a" opacity=".7" filter="url(#sf)"/>
-        <g class="bob">
-          <!-- base -->
-          <rect x="628" y="700" width="150" height="40" rx="16" fill="#161f34"/>
-          <circle class="wheel" cx="660" cy="748" r="30" fill="#10192b"/><circle cx="660" cy="748" r="12" fill="#2b6bff"/>
-          <circle class="wheel" cx="746" cy="748" r="30" fill="#10192b"/><circle cx="746" cy="748" r="12" fill="#2b6bff"/>
-          <!-- body -->
-          <rect x="632" y="500" width="146" height="220" rx="62" fill="url(#bodyW)"/>
-          <rect x="632" y="500" width="146" height="220" rx="62" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="2"/>
-          <!-- head -->
-          <rect x="640" y="512" width="130" height="96" rx="34" fill="#0b1730"/>
-          <g class="eye"><ellipse cx="684" cy="556" rx="15" ry="17" fill="url(#eyeg)" filter="url(#sf)"/><ellipse cx="684" cy="556" rx="10" ry="12" fill="url(#eyeg)"/><ellipse cx="726" cy="556" rx="15" ry="17" fill="url(#eyeg)" filter="url(#sf)"/><ellipse cx="726" cy="556" rx="10" ry="12" fill="url(#eyeg)"/></g>
-          <rect x="672" y="628" width="66" height="9" rx="4" fill="url(#led)" opacity=".9"/>
-          <!-- arm + tray in front -->
-          <path d="M632 630 q-46 6 -54 60" fill="none" stroke="#c7d3e6" stroke-width="16" stroke-linecap="round"/>
-          <rect x="556" y="660" width="150" height="20" rx="9" fill="#c3cfe2"/>
-          <!-- carried product on tray -->
-          <g class="traybox"><rect x="600" y="620" width="52" height="42" rx="5" fill="url(#cardF)"/><path d="M600 634 h52" stroke="#a9812f" stroke-width="2.5" opacity=".6"/></g>
-        </g>
-      </g>
-    </svg>
+    <video class="heroart" autoplay muted loop playsinline preload="auto" poster="robot-portada-poster.jpg" aria-label="Robot autónomo KIBOT entrega un pedido a un cliente en una tienda">
+      <source src="robot-portada.mp4" type="video/mp4">
+    </video>
   </div>
   <div class="inner">
     <span class="kick reveal"><span class="pulse"></span> Proyecto activo · Quito, Ecuador</span>
